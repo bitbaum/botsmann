@@ -29,6 +29,7 @@ concurrency:
 jobs:
   verify:
     name: Format, lint, test, build
+    timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
