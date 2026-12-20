@@ -290,13 +290,14 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             },
             {
               icon: '🌍',
-              title: '130+ Jurisdictions',
-              description: 'All 50 US states, 27 EU countries, 26 Swiss cantons, and more.',
+              title: 'Any Jurisdiction You Name',
+              description:
+                'Say where your matter sits; answers are framed for that place and say when to check locally.',
             },
             {
               icon: '📋',
-              title: 'Complete Audit Trail',
-              description: 'Every action logged and encrypted. Full transparency for compliance.',
+              title: 'Audit Trail (planned)',
+              description: 'A record of every action in a data room. Not built yet.',
             },
             {
               icon: '💬',
@@ -365,46 +366,6 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             },
           ],
         } as BenefitsContent,
-      },
-      {
-        id: 'testimonials',
-        type: 'testimonials',
-        content: {
-          badge: 'What Legal Professionals Say',
-          title: 'Trusted by Legal Professionals',
-          subtitle:
-            'Legal experts collaborate in AI-powered data rooms with multi-level privacy controls.',
-          testimonials: [
-            {
-              quote:
-                'The team behind Lex is doing something extraordinary. Their combination of deep legal understanding and cutting-edge AI is impressive.',
-              author: '@LegalEagle_CH',
-              role: 'Partner, International Law Firm',
-              company: 'Zurich, Switzerland',
-              tag: 'Corporate Law',
-            },
-            {
-              quote:
-                "I've reviewed their technical approach and vision for AI-assisted legal work. The methodology is sound and forward-thinking.",
-              author: '@TechLawProf',
-              role: 'Professor of Legal Tech',
-              company: 'University of St. Gallen',
-              tag: 'Legal Technology',
-            },
-            {
-              quote:
-                "What impressed me most is their commitment to building this responsibly. They're not promising overnight transformation.",
-              author: '@DataRoomQueen',
-              role: 'Legal Counsel, Tech Startup',
-              company: 'Berlin, Germany',
-              tag: 'Tech & IP Law',
-            },
-          ],
-          cta: {
-            text: 'Join Legal Professionals Shaping the Future',
-            href: '#cta',
-          },
-        } as TestimonialsContent,
       },
       {
         id: 'vision',
@@ -487,7 +448,7 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
               icon: '🎓',
               title: 'Enhanced Expertise',
               description:
-                'Lawyers spend 30-40% on routine tasks. AI frees them to focus on strategy.',
+                'AI takes on routine drafting and review, so lawyers spend more time on strategy.',
             },
             {
               icon: '⚖️',
@@ -518,11 +479,11 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
               items: [
                 {
                   title: 'Large Language Models',
-                  description: 'Claude, GPT-4, custom fine-tuned models',
+                  description: 'Open models via Groq and OpenRouter, or a local model',
                 },
                 {
                   title: 'Vector Databases',
-                  description: 'Pinecone, Weaviate for semantic search',
+                  description: 'pgvector in Postgres for semantic search',
                 },
                 {
                   title: 'RAG Architecture',
@@ -545,9 +506,12 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             {
               title: 'Privacy & Security',
               items: [
-                { title: 'End-to-End Encryption', description: 'Zero-knowledge architecture' },
+                {
+                  title: 'Encrypted in Transit',
+                  description: 'TLS everywhere; never used for training',
+                },
                 { title: 'On-Premise Deployment', description: 'Self-hosted for sensitive data' },
-                { title: 'GDPR Compliance', description: 'Privacy-first by design' },
+                { title: 'Hosted in the EU', description: 'Privacy-first by design' },
               ],
             },
           ],
@@ -698,49 +662,6 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             },
           ],
         } as BenefitsContent,
-      },
-      {
-        id: 'medbox',
-        type: 'features',
-        content: {
-          badge: 'Home Health Lab',
-          title: 'MedBox: Your Home Health Laboratory',
-          subtitle:
-            'Clinical-grade diagnostics at home. MedBox automates health monitoring and puts the power of a medical lab at your fingertips.',
-          columns: 3,
-          features: [
-            {
-              icon: '\u{1F4C8}',
-              title: 'Continuous Glucose Monitor',
-              description: 'Real-time blood glucose tracking without finger pricks.',
-            },
-            {
-              icon: '\u2764\uFE0F',
-              title: '12-Lead ECG Monitor',
-              description: 'Clinical-grade heart monitoring and arrhythmia detection.',
-            },
-            {
-              icon: '\u{1F9EA}',
-              title: 'Blood Chemistry Analyzer',
-              description: 'Complete blood count, lipid panels, and metabolic testing.',
-            },
-            {
-              icon: '\u{1FA78}',
-              title: 'Blood Pressure System',
-              description: 'Continuous monitoring with physician-grade accuracy.',
-            },
-            {
-              icon: '\u{1F634}',
-              title: 'Sleep & Recovery Monitor',
-              description: 'Tracks deep sleep, REM, HRV, and respiratory patterns.',
-            },
-            {
-              icon: '\u2696\uFE0F',
-              title: 'Body Composition Scanner',
-              description: 'Measures muscle mass, visceral fat, and bone density.',
-            },
-          ],
-        } as FeaturesContent,
       },
       {
         id: 'health-topics',

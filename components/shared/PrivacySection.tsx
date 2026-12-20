@@ -18,9 +18,9 @@ export const PrivacySection: FC = () => {
         </svg>
       ),
       iconBg: 'bg-action-tint',
-      title: 'End-to-End Encryption',
+      title: 'Encrypted in transit',
       description:
-        'Your conversations and documents are encrypted in transit and at rest. We cannot read your data.',
+        'Your conversations travel encrypted. To answer, they are processed by our AI model providers; they are never used to train models.',
     },
     {
       icon: (
