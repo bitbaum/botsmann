@@ -141,7 +141,6 @@ const bots: Bot[] = [
         { id: 'demo', label: 'Demo', icon: '💻', section: 'demo' },
         { id: 'features', label: 'Features', icon: '✨', section: 'features' },
         { id: 'professionals', label: 'For Professionals', icon: '👨‍⚕️', section: 'professionals' },
-        { id: 'medbox', label: 'MedBox', icon: '🔬', section: 'medbox' },
         { id: 'health-topics', label: 'Topics', icon: '🩺', section: 'health-topics' },
         { id: 'vision', label: 'Vision', icon: '🚀', section: 'vision' },
       ],
@@ -182,7 +181,6 @@ const bots: Bot[] = [
       menuItems: [
         { id: 'demo', label: 'Demo', icon: '💻', section: 'demo' },
         { id: 'features', label: 'Features', icon: '⚖️', section: 'features' },
-        { id: 'testimonials', label: 'Testimonials', icon: '💬', section: 'testimonials' },
         { id: 'vision', label: 'Vision', icon: '🚀', section: 'vision' },
         { id: 'technology', label: 'Technology', icon: '⚙️', section: 'technology' },
         { id: 'get-started', label: 'Join Waitlist', icon: '✨', section: 'cta' },
