@@ -67,8 +67,8 @@ export default function About() {
         <div className="bg-action-tint rounded-2xl p-8 border border-edge">
           <p className="text-lg text-gray-700 mb-6">
             Your conversations with our AI professionals are private. We do not use your data to
-            train models. We do not share your information with third parties. Your health
-            questions, legal concerns, and business plans remain yours.
+            train models. To answer you, your messages are processed by our AI model providers, and
+            by no one else. Your health questions, legal concerns, and business plans remain yours.
           </p>
           <ul className="space-y-3">
             <li className="flex items-center gap-3">
@@ -107,9 +107,8 @@ export default function About() {
           </p>
           <p className="text-lg text-gray-700 mb-6">
             <strong className="text-gray-900">Embodied AI is a core part of our vision.</strong> We
-            are working with leading hardware and robotics companies to bring AI professionals into
-            the physical world - as companions, assistants, and trusted advisors that can see, hear,
-            and interact with your environment.
+            want to bring AI professionals into the physical world - as companions, assistants, and
+            trusted advisors that can see, hear, and interact with your environment.
           </p>
           <p className="text-lg text-gray-700">
             This is not science fiction. It is the next step in making expert guidance truly
@@ -137,7 +136,7 @@ export default function About() {
             </li>
             <li className="flex items-center gap-3">
               <span className="text-action">&#10140;</span>
-              <span className="text-gray-700">HIPAA and GDPR compliance</span>
+              <span className="text-gray-700">Data processing agreements on request</span>
             </li>
             <li className="flex items-center gap-3">
               <span className="text-action">&#10140;</span>

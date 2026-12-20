@@ -81,7 +81,7 @@ const faqData: FAQItem[] = [
     category: 'Integration & Deployment',
     question: 'Is my data secure with Botsmann?',
     answer:
-      'Security is our top priority. We implement enterprise-grade encryption, SOC 2 compliance standards, GDPR-compliant data handling, and offer data residency options. For sensitive industries, we provide on-premise deployment with complete data isolation.',
+      'Conversations are encrypted in transit, hosted in the EU and never used to train models. To answer, messages are processed by our AI model providers. Botsmann holds no security certifications yet. For sensitive work, Botsmann can run on your own hardware with a local model.',
   },
   // Pricing & Support
   {

@@ -103,7 +103,7 @@ export default function EnterprisePage() {
       ),
       title: 'SSO Integration',
       description:
-        'Single sign-on with your existing identity provider. Support for SAML, OAuth, and OIDC.',
+        'Planned: single sign-on with your existing identity provider. Not available yet.',
     },
     {
       icon: (
@@ -117,7 +117,7 @@ export default function EnterprisePage() {
         </svg>
       ),
       title: 'Audit Logs',
-      description: 'Complete activity logging for compliance. Track who accessed what and when.',
+      description: 'Planned: a record of who accessed what and when. Not available yet.',
     },
     {
       icon: (
@@ -136,13 +136,13 @@ export default function EnterprisePage() {
     },
   ];
 
+  // What is true today, not certifications: Botsmann holds none (no SOC 2,
+  // ISO 27001 or HIPAA audit, no BAA). Listing them was a claim nobody could back.
   const compliance = [
-    { name: 'SOC 2 Type II', icon: '✓' },
-    { name: 'HIPAA', icon: '✓' },
-    { name: 'GDPR', icon: '✓' },
-    { name: 'ISO 27001', icon: '✓' },
-    { name: 'Data Residency', icon: '✓' },
-    { name: 'BAA Available', icon: '✓' },
+    { name: 'Encrypted in transit', icon: '✓' },
+    { name: 'Hosted in the EU', icon: '✓' },
+    { name: 'Never used for training', icon: '✓' },
+    { name: 'Self-hosting possible', icon: '✓' },
   ];
 
   return (
@@ -286,7 +286,7 @@ export default function EnterprisePage() {
             <div className="text-center mb-10">
               <h2 className="text-3xl font-bold mb-4">Security & Compliance</h2>
               <p className="text-gray-300 max-w-2xl mx-auto">
-                Enterprise-grade security with full compliance support for regulated industries
+                What we do with your data today. Botsmann holds no security certifications yet
               </p>
             </div>
 
@@ -303,7 +303,8 @@ export default function EnterprisePage() {
             </div>
 
             <div className="mt-10 text-center text-gray-400 text-sm">
-              Need a specific compliance certification? Contact us to discuss your requirements.
+              Need a certification or a data processing agreement? Tell us what you need and we will
+              say honestly what we can offer.
             </div>
           </div>
         </section>
