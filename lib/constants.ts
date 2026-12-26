@@ -81,11 +81,9 @@ export const DOMAIN_ERRORS = {
 // so a paid id there turns an outage into a bill. `ai-kit`'s `modelCost` is now
 // what enforces it, over the whole list rather than over one default.
 export const API_CONFIG = {
-  // Groq
-  GROQ_API_URL: 'https://api.groq.com/openai/v1/chat/completions',
-
-  // OpenRouter
-  OPENROUTER_API_URL: 'https://openrouter.ai/api/v1/chat/completions',
+  // The vendors' addresses are not written here: `lib/llm-client.ts` takes
+  // them from `@bitbaum/ai-kit`, their one home. Two constants that repeated
+  // them were read by nothing.
 
   // Token limits
   MAX_CONTEXT_CHARS: 8000,
