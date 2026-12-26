@@ -5,7 +5,7 @@ import { generateWithBestProvider } from '@/lib/llm-client';
  * Converts a one-word shopping query into structured search parameters.
  *
  * Routed through `generateWithBestProvider` (Ollama -> Groq -> OpenRouter),
- * not a hardcoded OpenAI call: this used to `fetch` `api.openai.com` directly
+ * not a hardcoded call to one vendor: this used to `fetch` OpenAI directly
  * with a single model and no fallback, which meant it was dead code the
  * moment `OPENAI_API_KEY` was unset (it always is in production) or OpenAI
  * had an outage. Any failure -- provider unavailable, malformed JSON, no
