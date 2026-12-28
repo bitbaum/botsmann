@@ -253,7 +253,7 @@ const knowledgeChunks: KnowledgeChunk[] = [
     id: 'privacy-first',
     topic: 'Privacy & Security',
     question: 'How does Botsmann handle privacy and data security?',
-    content: `Privacy is at the core of Botsmann. We build private AI assistants where your data stays yours. You can choose to run the AI locally on your computer for maximum privacy, or in the cloud for anywhere access. For local setups, there are no subscriptions required—you own it forever. We never share your data with third parties, and you have complete control over your information.`,
+    content: `On this site your messages are sent to an AI model provider (Groq or OpenRouter) to be answered, and that provider's terms apply. We do not train models on your data. Documents and conversations you save are stored on our server; you can delete each of them, or your whole account. Botsmann is open source, so you can also run it on your own computer with a local model, and then no outside provider reads your messages.`,
     keywords: ['privacy', 'security', 'data', 'private', 'local', 'safe', 'secure', 'protection'],
   },
 
@@ -285,7 +285,7 @@ const knowledgeChunks: KnowledgeChunk[] = [
     id: 'how-step-3',
     topic: 'How It Works',
     question: 'Do I need a subscription?',
-    content: `Step 3: You own it forever! Your AI assistant knows your information and is ready to help. For local setups, there are no subscriptions required—it's yours to keep. Cloud deployments have ongoing hosting costs, but you still own your data and can export it anytime.`,
+    content: `Step 3: Your AI assistant answers from the documents you gave it. If you run the open source code yourself with a local model, there is no subscription. On this site you can delete your documents, conversations or account at any time; there is no data export.`,
     keywords: ['subscription', 'cost', 'price', 'own', 'forever', 'keep', 'payment', 'pricing'],
   },
 
@@ -326,14 +326,14 @@ const knowledgeChunks: KnowledgeChunk[] = [
     id: 'bot-medical-overview',
     topic: 'AI Assistants',
     question: 'What is Imhotep the Medical Expert?',
-    content: `Imhotep is our Medical Expert Assistant—a private AI health assistant that works with your medical history, lab results, and treatment records. It's designed to support healthcare professionals with evidence-based insights and comprehensive research analysis. Named after the ancient Egyptian physician, Imhotep helps you stay current with medical research and make informed decisions.`,
+    content: `Imhotep is our AI health assistant: a general AI model with instructions for health questions. It gives general health information and explains lab results in plain language. It has no medical database or literature search, can be wrong, and is not a doctor. It is named after the ancient Egyptian physician.`,
     keywords: ['imhotep', 'medical', 'health', 'doctor', 'healthcare', 'lab', 'treatment'],
   },
   {
     id: 'bot-medical-features',
     topic: 'AI Assistants',
     question: 'What can the Medical Expert do?',
-    content: `The Medical Expert (Imhotep) provides: Evidence-based insights from medical literature, research assistance and analysis, case analysis support, medical literature review, and clinical guidelines integration. It's designed to assist medical professionals in staying current with research while keeping your health data private and secure. Note: It supports healthcare professionals and is not a replacement for medical advice.`,
+    content: `Imhotep provides: general health information, lab results explained in plain language, symptom information and wellness guidance. Your messages are sent to an AI model provider to be answered. Note: it is an AI model, not a medical device, and not a replacement for medical advice.`,
     keywords: ['medical', 'features', 'evidence', 'research', 'clinical', 'health', 'guidelines'],
   },
 
@@ -342,7 +342,7 @@ const knowledgeChunks: KnowledgeChunk[] = [
     id: 'bot-legal-overview',
     topic: 'AI Assistants',
     question: 'What is Lex the Legal Expert?',
-    content: `Lex is our Legal Expert Assistant—a Swiss legal assistant with AI analysis, lawyer collaboration features, and jurisdiction-specific expertise. It helps navigate legal complexities with comprehensive legal research and analysis support for legal professionals.`,
+    content: `Lex is our AI legal assistant: a general AI model with instructions for legal questions. It gives general legal information framed for the jurisdiction you name and reads documents you upload. It has no case law database, no lawyer is involved, and it is not legal advice.`,
     keywords: ['lex', 'legal', 'lawyer', 'law', 'swiss', 'jurisdiction', 'contract'],
   },
   {

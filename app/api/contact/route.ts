@@ -57,7 +57,7 @@ export async function POST(req: NextRequest) {
     }
 
     return jsonError(
-      'Contact delivery is temporarily unavailable. Please use the email link instead.',
+      'Contact delivery is temporarily unavailable. Please try again later.',
       'SERVICE_UNAVAILABLE',
       HTTP_STATUS.SERVICE_UNAVAILABLE,
     );

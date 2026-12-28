@@ -16,7 +16,7 @@ export function Footer() {
             <Logo size="sm" />
           </div>
           <p className="text-gray-500 text-sm leading-relaxed">
-            Your Private AI Professionals. Expert guidance 24/7.
+            Your Private AI Professionals. AI guidance 24/7.
           </p>
         </div>
 
@@ -129,7 +129,16 @@ export function Footer() {
 
       <div className="border-t border-gray-100 py-6 text-center text-gray-500">
         <p>
-          &copy; {new Date().getFullYear()} {site.name}. All rights reserved.
+          &copy; {new Date().getFullYear()} {site.name}. Open source under the{' '}
+          <a
+            href={`${site.social.github}/blob/main/LICENSE`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-action transition-colors"
+          >
+            MIT licence
+          </a>
+          .
         </p>
         <p className="text-xs mt-2 text-gray-400">Your Private AI Professionals</p>
       </div>

@@ -65,8 +65,7 @@ export default function ContactPage() {
       <div className="mb-12 text-center">
         <h1 className="mb-4 text-4xl font-semibold tracking-tight">Contact Us</h1>
         <p className="mx-auto max-w-2xl text-lg text-gray-600">
-          Have questions about our AI solutions? We're here to help. Reach out to our team using the
-          form below.
+          Questions about Botsmann? Write to us with the form below.
         </p>
       </div>
 
@@ -76,17 +75,10 @@ export default function ContactPage() {
 
           <div className="mb-8 space-y-6">
             <div>
-              <h3 className="mb-2 text-lg font-medium text-gray-900">Email</h3>
+              <h3 className="mb-2 text-lg font-medium text-gray-900">How to reach us</h3>
               <p className="text-gray-600">
-                <a href="mailto:info@botsmann.com" className="text-action hover:underline">
-                  info@botsmann.com
-                </a>
+                Through the form on this page. There is no phone line and no public email address.
               </p>
-            </div>
-
-            <div>
-              <h3 className="mb-2 text-lg font-medium text-gray-900">Office Hours</h3>
-              <p className="text-gray-600">Monday – Friday: 9am – 5pm CET</p>
             </div>
 
             <div>
@@ -96,17 +88,11 @@ export default function ContactPage() {
           </div>
 
           <div className="rounded-xl bg-gray-50 p-6">
-            <h3 className="mb-3 text-lg font-medium text-gray-900">Looking for a demo?</h3>
-            <p className="text-gray-600 mb-4">
-              Schedule a personalized demo with one of our product specialists to see our AI
-              solutions in action.
+            <h3 className="mb-3 text-lg font-medium text-gray-900">What happens to your message</h3>
+            <p className="text-gray-600">
+              Your name, email and message are stored on our server. If you dictate with the
+              microphone, the recording is sent to a speech-to-text provider to be written out.
             </p>
-            <button
-              className="rounded-md bg-white px-4 py-2 text-sm font-medium text-action border border-action hover:bg-action hover:text-white transition-colors"
-              onClick={() => window.open('https://calendly.com/botsmann/demo', '_blank')}
-            >
-              Schedule a Demo
-            </button>
           </div>
         </div>
 
@@ -129,9 +115,7 @@ export default function ContactPage() {
                   />
                 </svg>
                 <h3 className="mt-3 text-xl font-medium text-gray-900">Thank you!</h3>
-                <p className="mt-2 text-gray-600">
-                  We've received your message and will get back to you soon.
-                </p>
+                <p className="mt-2 text-gray-600">We've received your message and saved it.</p>
                 <button
                   className="mt-5 rounded-md bg-action px-4 py-2 text-sm font-medium text-white hover:bg-action/90 transition-colors"
                   onClick={() => setIsSubmitted(false)}

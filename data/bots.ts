@@ -120,18 +120,17 @@ const bots: Bot[] = [
   {
     slug: 'medical-expert',
     title: 'Medical Expert Assistant',
-    description: 'AI-powered medical knowledge and consultation support',
+    description: 'General health information from an AI model',
     overview:
-      'Supporting healthcare professionals with evidence-based insights and comprehensive research analysis.',
+      'General health information and plain-language explanations from an AI model. Not a doctor and not a medical device.',
     features: [
-      'Evidence-based insights',
-      'Research assistance',
-      'Case analysis',
-      'Medical literature review',
-      'Clinical guidelines integration',
+      'Health information',
+      'Lab results in plain language',
+      'Symptom information',
+      'Wellness guidance',
     ],
     details:
-      'Designed to assist medical professionals in staying current with research, analyzing cases, and making informed decisions based on the latest medical evidence.',
+      'Imhotep is a general AI model with instructions for health questions. It has no medical database or literature search and can be wrong. It tells you when to see a professional.',
     nav: {
       navTitle: 'Imhotep',
       emoji: '⚕️',
@@ -140,22 +139,21 @@ const bots: Bot[] = [
       menuItems: [
         { id: 'demo', label: 'Demo', icon: '💻', section: 'demo' },
         { id: 'features', label: 'Features', icon: '✨', section: 'features' },
-        { id: 'professionals', label: 'For Professionals', icon: '👨‍⚕️', section: 'professionals' },
         { id: 'health-topics', label: 'Topics', icon: '🩺', section: 'health-topics' },
         { id: 'vision', label: 'Vision', icon: '🚀', section: 'vision' },
       ],
     },
     display: {
-      tagline: 'Evidence-based health insights',
+      tagline: 'Health information in plain language',
       whatItDoes:
-        'Analyzes medical literature, symptoms, and data to provide evidence-based health information',
-      inputData: 'Symptoms, medical history, lab results, research papers',
-      output: 'Evidence-based insights, specialist recommendations, treatment options',
+        'Answers health questions and explains results in plain language, from a general AI model',
+      inputData: 'Symptoms, lab results, your questions',
+      output: 'General information and questions to take to your doctor',
       useCases: [
-        'Second opinions',
-        'Research rare conditions',
-        'Treatment comparisons',
-        'Clinical studies',
+        'Understanding a lab report',
+        'Preparing for an appointment',
+        'Everyday wellness questions',
+        'Explaining medical terms',
       ],
     },
   },
@@ -163,16 +161,15 @@ const bots: Bot[] = [
     slug: 'legal-expert',
     title: 'Legal Expert Assistant',
     description: 'Navigate legal complexities with AI guidance',
-    overview: 'Comprehensive legal research and analysis support for legal professionals.',
+    overview: 'General legal information and document analysis from an AI model. Not a lawyer.',
     features: [
-      'Legal research',
+      'Legal information',
       'Document analysis',
-      'Case law insights',
-      'Regulatory compliance',
       'Contract review assistance',
+      'Framed for the jurisdiction you name',
     ],
     details:
-      'Our Legal Expert Assistant combines advanced legal knowledge with AI capabilities to provide comprehensive support for legal research and analysis.',
+      'Lex is a general AI model with instructions for legal questions. It has no case law database and can be wrong. It tells you when to see a lawyer.',
     nav: {
       navTitle: 'Lex',
       emoji: '⚖️',
@@ -183,15 +180,15 @@ const bots: Bot[] = [
         { id: 'features', label: 'Features', icon: '⚖️', section: 'features' },
         { id: 'vision', label: 'Vision', icon: '🚀', section: 'vision' },
         { id: 'technology', label: 'Technology', icon: '⚙️', section: 'technology' },
-        { id: 'get-started', label: 'Join Waitlist', icon: '✨', section: 'cta' },
+        { id: 'get-started', label: 'Get Started', icon: '✨', section: 'cta' },
       ],
     },
     display: {
       tagline: 'Your AI-powered legal companion',
       whatItDoes:
-        'Analyzes legal cases, matches you with expert lawyers, and provides secure collaborative workspaces',
+        'Answers legal questions and reads the documents you upload, framed for the jurisdiction you name',
       inputData: 'Legal documents, case descriptions, jurisdiction info',
-      output: 'AI case analysis, lawyer matches, secure data room',
+      output: 'General legal information and questions to take to a lawyer',
       useCases: [
         'Immigration cases',
         'Employment disputes',

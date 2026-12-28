@@ -35,7 +35,7 @@ export const professionals: Professional[] = [
     role: 'Legal',
     tagline: 'Contract reviews, legal questions, case analysis',
     description:
-      'Get guidance on legal matters from contract analysis to understanding your rights. Dr. Lex helps you navigate legal complexities with clear, actionable insights.',
+      'Get guidance on legal matters from contract analysis to understanding your rights. Lex helps you navigate legal complexities with clear explanations.',
     emoji: '⚖️',
     accentColor: 'blue',
     capabilities: [
@@ -75,7 +75,7 @@ Always remind users to consult with a licensed attorney for important legal deci
     role: 'Health',
     tagline: 'Health questions, symptom guidance, wellness support',
     description:
-      'Your trusted AI health companion for understanding symptoms, health information, and wellness guidance. Dr. Imhotep helps you make informed health decisions.',
+      'Your AI health companion for understanding symptoms, health information, and wellness guidance. Imhotep is an AI model, not a doctor.',
     emoji: '⚕️',
     accentColor: 'green',
     capabilities: [

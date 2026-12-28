@@ -9,7 +9,7 @@ export const botHeroConfigs: Record<string, BotHeroConfig> = {
     badge: { emoji: '⚖️', text: 'Private AI Node' },
     title: 'Lex',
     titleSuffix: 'Your AI Legal Assistant',
-    subtitle: 'Comprehensive legal research and analysis support for legal professionals.',
+    subtitle: 'General legal information and document analysis from an AI model. Not a lawyer.',
     primaryCTA: { text: 'Chat with Lex', href: '', external: true }, // href set dynamically
     secondaryCTA: { text: 'Try Demo', href: '#demo' },
     botInfo: {
@@ -23,16 +23,16 @@ export const botHeroConfigs: Record<string, BotHeroConfig> = {
       {
         role: 'bot',
         content:
-          "I'll search through the latest directives and case law to provide a concise overview.",
+          'I can give you an overview from what the model knows. I have no case law database, so check the cases I name.',
       },
     ],
   },
 
   'medical-expert': {
-    title: 'Dr. Imhotep',
+    title: 'Imhotep',
     titleSuffix: 'AI Health Assistant',
     subtitle:
-      'Your personal AI health companion, offering evidence-based guidance for a healthier life.',
+      'Your personal AI health companion: general health information from an AI model, not a doctor.',
     primaryCTA: { text: 'Chat with Imhotep', href: '', external: true },
     secondaryCTA: { text: 'Explore Features', href: '#features' },
     botInfo: {
@@ -44,7 +44,7 @@ export const botHeroConfigs: Record<string, BotHeroConfig> = {
       {
         role: 'bot',
         content:
-          "I'm here to provide evidence-based health guidance. How can I assist with your health journey today?",
+          'I can give general health information. I am an AI model, not a doctor. How can I help today?',
       },
       {
         role: 'user',
@@ -57,10 +57,10 @@ export const botHeroConfigs: Record<string, BotHeroConfig> = {
       },
     ],
     keyBenefits: [
-      { emoji: '✓', text: 'Evidence-based guidance' },
-      { emoji: '✓', text: 'Personalized advice' },
+      { emoji: '✓', text: 'General health information' },
+      { emoji: '✓', text: 'Plain-language explanations' },
       { emoji: '✓', text: '24/7 availability' },
-      { emoji: '✓', text: 'Latest medical research' },
+      { emoji: '✓', text: 'Not a doctor, no diagnosis' },
     ],
     showMobileBenefits: true,
   },

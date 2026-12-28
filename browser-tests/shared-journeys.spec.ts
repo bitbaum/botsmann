@@ -21,20 +21,14 @@ test('shared article navigation works at the actual viewport', async ({ page }) 
   const errors: string[] = [];
   page.on('pageerror', (error) => errors.push(error.stack ?? error.message));
   await page.goto('/blog');
-  await page.locator('a[href="/blog/future-focused-investment-strategy"]').first().click();
+  // The one published post. It has two headings, so bip-kit's table of
+  // contents (shown from three) does not render and is not exercised here.
+  await page.locator('a[href="/blog/welcome-post"]').first().click();
+  await expect(page).toHaveURL(/\/blog\/welcome-post$/);
   await expect(
-    page.getByRole('heading', {
-      name: 'The Future-Focused Investment Strategy: Balancing Vision and Volatility',
-      level: 1,
-    }),
+    page.getByRole('heading', { name: 'Welcome to the Botsmann Blog', level: 1 }),
   ).toBeVisible();
-  const toc = page.locator('a[href="#the-foundation-commodities-as-the-bedrock"]');
-  await expect(toc.first()).toBeVisible();
-  await toc.first().click();
-  await expect(page).toHaveURL(/#the-foundation-commodities-as-the-bedrock$/);
-  await expect(
-    page.getByRole('heading', { name: 'The Foundation: Commodities as the Bedrock' }),
-  ).toBeInViewport();
+  await expect(page.getByRole('heading', { name: 'Our Mission' })).toBeVisible();
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1),
   ).toBe(true);
