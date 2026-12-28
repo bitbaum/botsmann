@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Blog | Botsmann',
     description: 'Insights and updates from the Botsmann team on AI, technology, and innovation.',
-    url: 'https://botsmann.com/blog',
+    url: 'https://botsmann.orangecat.ch/blog',
     siteName: 'Botsmann',
     type: 'website',
   },

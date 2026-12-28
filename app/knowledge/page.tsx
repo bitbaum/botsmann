@@ -23,84 +23,60 @@ const faqData: FAQItem[] = [
   // Getting Started
   {
     category: 'Getting Started',
-    question: 'What is Botsmann and how can it help my business?',
+    question: 'What is Botsmann?',
     answer:
-      'Botsmann is an AI bot platform that provides specialized intelligent assistants for various domains including legal, medical, research, and language learning. We help businesses automate tasks, provide 24/7 customer support, and enhance productivity through custom AI solutions tailored to your specific industry needs.',
+      'Botsmann is a set of AI assistants for law, health, research, language, art and business. Each one is an AI model with instructions for its field, not a licensed professional. You can chat with them, upload documents to ask about, and build your own bot.',
   },
   {
     category: 'Getting Started',
     question: 'Do I need technical expertise to use Botsmann bots?',
     answer:
-      'No technical expertise is required to use our pre-built bots. Simply choose the bot that fits your needs and start interacting through natural conversation. For custom bot development or integrations, our consulting team can handle the technical aspects while you focus on your business goals.',
+      'No. Choose the bot that fits your question and write to it in your own words. Building your own bot takes a name, instructions and, if you like, your documents.',
   },
   {
     category: 'Getting Started',
     question: 'How do I get started with a Botsmann bot?',
     answer:
-      'Getting started is simple: 1) Browse our collection of specialized bots, 2) Select one that matches your needs, 3) Start interacting through natural language conversation. For enterprise solutions or custom bots, contact our consulting team for a personalized demo and implementation plan.',
+      '1) Browse the bots, 2) pick the one that matches your question, 3) start the conversation. It is free to try and needs no credit card.',
   },
   // Building AI Bots
   {
     category: 'Building AI Bots',
     question: 'What technologies do you use to build AI bots?',
     answer:
-      'We leverage cutting-edge AI technologies including large language models (LLMs) like GPT-4 and Claude, combined with custom fine-tuning, retrieval-augmented generation (RAG), and domain-specific knowledge bases. Our tech stack includes Next.js, TypeScript, and various AI/ML frameworks for robust, scalable solutions.',
+      'Open language models reached through Groq and OpenRouter, or a local model through Ollama; retrieval-augmented generation (RAG) over your documents, with pgvector in Postgres; Next.js and TypeScript. The source code is public under the MIT licence.',
   },
   {
     category: 'Building AI Bots',
-    question: 'Can you build a custom bot for my specific industry?',
+    question: 'Can I have a custom bot for my specific field?',
     answer:
-      'Absolutely! Our consulting team specializes in building custom AI bots for any industry. We analyze your workflows, understand your unique requirements, and develop tailored solutions. From healthcare compliance to financial advisory, we have experience across diverse sectors.',
-  },
-  {
-    category: 'Building AI Bots',
-    question: 'How long does it take to develop a custom AI bot?',
-    answer:
-      'Development timelines vary based on complexity. Simple chatbots can be deployed in 2-4 weeks, while sophisticated enterprise solutions with custom integrations typically take 2-3 months. We provide detailed project timelines during our initial consultation.',
+      'Yes, you can build one yourself: give a bot a name, instructions and your documents, and it answers from them. For something larger, write to us through the contact form.',
   },
   {
     category: 'Building AI Bots',
     question: 'What is RAG and why is it important for AI bots?',
     answer:
-      'RAG (Retrieval-Augmented Generation) combines the power of large language models with your specific knowledge base. This ensures your bot provides accurate, up-to-date information from your documents, databases, and proprietary content rather than generic responses.',
+      'RAG (Retrieval-Augmented Generation) finds the passages in your documents that match a question and gives them to the language model with it. The bot can then answer from your documents instead of only from what the model knows. It can still be wrong, so check what matters.',
   },
   // Integration & Deployment
   {
     category: 'Integration & Deployment',
-    question: 'Can Botsmann bots integrate with my existing systems?',
-    answer:
-      'Yes, our bots are designed for seamless integration. We support connections with CRMs (Salesforce, HubSpot), communication platforms (Slack, Teams, WhatsApp), helpdesk systems (Zendesk, Freshdesk), and custom APIs. Our team handles the technical integration process.',
-  },
-  {
-    category: 'Integration & Deployment',
     question: 'What deployment options are available?',
     answer:
-      'We offer flexible deployment options: cloud-hosted (managed by us), on-premise (for sensitive data requirements), and hybrid solutions. All deployments include monitoring, maintenance, and regular updates to ensure optimal performance.',
+      'Two. Use Botsmann on this site, or run the open source code (MIT licence) on your own server, with a local model if no outside provider should read your messages.',
   },
   {
     category: 'Integration & Deployment',
     question: 'Is my data secure with Botsmann?',
     answer:
-      'Conversations are encrypted in transit, hosted in the EU and never used to train models. To answer, messages are processed by our AI model providers. Botsmann holds no security certifications yet. For sensitive work, Botsmann can run on your own hardware with a local model.',
+      'Conversations are encrypted in transit and stored on our own server. We do not train models on them. To answer, messages are sent to an AI model provider (Groq or OpenRouter), whose terms apply. Botsmann holds no security certifications yet. For sensitive work, Botsmann can run on your own hardware with a local model.',
   },
   // Pricing & Support
   {
     category: 'Pricing & Support',
-    question: 'How much does it cost to build a custom AI bot?',
+    question: 'What does Botsmann cost?',
     answer:
-      'Pricing depends on complexity, integrations, and support requirements. We offer three tiers: Starter (pre-built bots), Professional (customized solutions), and Enterprise (full custom development with dedicated support). Contact us for a detailed quote based on your specific needs.',
-  },
-  {
-    category: 'Pricing & Support',
-    question: 'What kind of support do you provide?',
-    answer:
-      'We provide comprehensive support including: documentation and guides (free), email support (all tiers), priority support with SLAs (Professional+), and dedicated success managers (Enterprise). Our consulting packages also include training sessions for your team.',
-  },
-  {
-    category: 'Pricing & Support',
-    question: 'Do you offer training for our team?',
-    answer:
-      'Yes! Our consulting packages include training sessions covering bot management, conversation design best practices, and basic troubleshooting. We also provide documentation and video tutorials to help your team get the most out of your AI solution.',
+      'It is free to try with free models. You can add your own API key for other models; you then pay that provider directly.',
   },
 ];
 

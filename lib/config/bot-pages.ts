@@ -267,42 +267,27 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         type: 'features',
         content: {
           badge: 'Platform Features',
-          title: 'Everything You Need in One Workspace',
+          title: 'What Lex Does Today',
           subtitle:
-            'Collaborative data rooms designed for modern legal work. Secure, transparent, and built for teams.',
+            'An AI model with instructions for legal questions. It answers from what you tell it and from the documents you upload.',
           columns: 3,
           features: [
             {
               icon: '🤖',
-              title: 'AI + Human Collaboration',
+              title: 'Ask at Any Hour',
               description:
-                'Chat with AI 24/7, human lawyer joins when needed. No appointments required.',
-            },
-            {
-              icon: '🔐',
-              title: 'Multi-Level Access Control',
-              description: 'Granular permissions for your entire team. Control who sees what.',
+                'Chat with the AI whenever you like. No lawyer is on the other side, and nothing here is legal advice.',
             },
             {
               icon: '📁',
-              title: 'Smart File Organization',
-              description: 'AI auto-categorizes and analyzes documents. 8 intelligent categories.',
+              title: 'Your Documents',
+              description: 'Upload a contract or a letter and ask questions about what it says.',
             },
             {
               icon: '🌍',
               title: 'Any Jurisdiction You Name',
               description:
                 'Say where your matter sits; answers are framed for that place and say when to check locally.',
-            },
-            {
-              icon: '📋',
-              title: 'Audit Trail (planned)',
-              description: 'A record of every action in a data room. Not built yet.',
-            },
-            {
-              icon: '💬',
-              title: 'Real-Time Collaboration',
-              description: 'Live chat, file sharing, annotations. Everyone stays in sync.',
             },
           ],
         } as FeaturesContent,
@@ -317,22 +302,19 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
               icon: '📝',
               title: 'Describe Your Case',
               description:
-                'Select jurisdiction, legal area, upload files, and describe your situation.',
+                'Say where your matter sits, describe your situation and add your files.',
             },
             {
-              icon: '🎯',
-              title: 'Match with Lawyer',
-              description: 'AI finds the perfect attorney based on expertise and availability.',
+              icon: '🤖',
+              title: 'Lex Answers',
+              description:
+                'An AI model gives general legal information. It has no case law database and can be wrong.',
             },
             {
-              icon: '🏗️',
-              title: 'Workspace Created',
-              description: 'Private data room set up with files organized and encrypted.',
-            },
-            {
-              icon: '🚀',
-              title: 'Start Collaborating',
-              description: 'Chat with AI & lawyer, manage files, track timeline.',
+              icon: '⚖️',
+              title: 'Take It to a Lawyer',
+              description:
+                'For anything that matters, check the answer with a qualified lawyer. Lex does not find or provide one.',
             },
           ],
         } as HowItWorksContent,
@@ -357,7 +339,7 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             {
               icon: '⚖️',
               title: 'Law Firms',
-              description: 'Case management, client collaboration, document workflow',
+              description: 'A first read of documents, summaries and drafts to check',
             },
             {
               icon: '🏛️',
@@ -384,10 +366,6 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             {
               title: 'Transparent',
               description: 'Open about capabilities, limitations, and development progress',
-            },
-            {
-              title: 'Collaborative',
-              description: 'Built with input from legal professionals and researchers',
             },
             {
               title: 'Responsible',
@@ -470,9 +448,9 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         type: 'technology',
         content: {
           badge: 'Technology & Architecture',
-          title: 'Built on Cutting-Edge AI',
+          title: 'What Lex Is Built On',
           subtitle:
-            'We combine state-of-the-art language models with legal domain expertise and privacy-first architecture.',
+            'Open language models, search over your own documents, and instructions for legal questions.',
           categories: [
             {
               title: 'AI & ML',
@@ -492,15 +470,13 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
               ],
             },
             {
-              title: 'Legal Data',
+              title: 'Your Documents',
               items: [
-                { title: 'Case Law APIs', description: 'Integration with legal databases' },
-                { title: 'Document Processing', description: 'OCR, NLP for contract analysis' },
                 {
-                  icon: '🕸️',
-                  title: 'Knowledge Graphs',
-                  description: 'Structured legal relationships',
+                  title: 'Document Processing',
+                  description: 'Text is read from the PDFs you upload',
                 },
+                { title: 'Embeddings', description: 'Computed on our own server' },
               ],
             },
             {
@@ -508,10 +484,10 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
               items: [
                 {
                   title: 'Encrypted in Transit',
-                  description: 'TLS everywhere; never used for training',
+                  description: 'TLS; we do not train models on your data',
                 },
-                { title: 'On-Premise Deployment', description: 'Self-hosted for sensitive data' },
-                { title: 'Hosted in the EU', description: 'Privacy-first by design' },
+                { title: 'Model Providers', description: 'Messages go to Groq or OpenRouter' },
+                { title: 'Self-Hosting', description: 'Open source; runs with a local model' },
               ],
             },
           ],
@@ -519,15 +495,18 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             title: 'System Architecture',
             layers: [
               { title: 'User Interface', description: 'Chat, Document Upload, Dashboard' },
-              { title: 'AI Engine', description: 'LLM, RAG, Reasoning Layer' },
-              { title: 'Legal Data', description: 'Case Law, Statutes, Documents' },
+              { title: 'AI Engine', description: 'LLM, RAG' },
+              { title: 'Your Documents', description: 'Uploaded files, searched by meaning' },
             ],
           },
           principles: [
             { label: 'Modular:', description: 'Easy to update and improve' },
             { label: 'Scalable:', description: 'From single user to enterprise' },
-            { label: 'Private:', description: 'Your data never leaves your infrastructure' },
-            { label: 'Auditable:', description: 'Transparent reasoning and sources' },
+            {
+              label: 'Self-hostable:',
+              description: 'With a local model, messages stay on your server',
+            },
+            { label: 'Open:', description: 'The source code is public under the MIT licence' },
           ],
           feedbackForm: {
             title: 'We Want Your Feedback',
@@ -540,24 +519,16 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         id: 'cta',
         type: 'cta',
         content: {
-          title: 'Join the Waitlist',
-          subtitle:
-            'Be among the first to access Lex when we launch. Get early access, exclusive updates, and special pricing.',
+          title: 'Try Lex',
+          subtitle: 'Ask a legal question now. Free to try, no credit card.',
           primaryButton: {
-            text: 'Join the Waitlist',
-            href: '#waitlist',
-          },
-          secondaryButton: {
             text: 'Try Lex Now',
             href: '#demo',
           },
-          metrics: [
-            { label: 'Waitlist Members', dynamic: true },
-            { label: 'Active Cases', dynamic: true },
-            { label: 'Data Rooms Created', dynamic: true },
-            { label: 'Expected Launch', value: 'Q2 2026' },
-          ],
-          note: 'We believe in transparency. These numbers update in real-time.',
+          secondaryButton: {
+            text: 'Chat with Lex',
+            href: '/professionals/legal',
+          },
         } as CTAContent,
         isLast: true,
       },
@@ -590,8 +561,7 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         type: 'demo',
         content: {
           title: 'Try Imhotep Now',
-          subtitle:
-            'Experience AI-powered health guidance. Describe your concerns and get evidence-based insights.',
+          subtitle: 'Describe your concerns and get general health information from an AI model.',
         } as DemoContent,
       },
       {
@@ -600,13 +570,14 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         content: {
           badge: 'For Everyone',
           title: 'Your Personal Health Companion',
-          subtitle: 'Evidence-based guidance accessible to everyone, anytime.',
+          subtitle: 'General health information, accessible to everyone, anytime.',
           columns: 3,
           features: [
             {
               icon: '🔬',
-              title: 'Evidence-Based Insights',
-              description: 'Access the latest medical research and guidelines.',
+              title: 'Health Information',
+              description:
+                'General information from an AI model. It has no live access to medical research and can be wrong.',
             },
             {
               icon: '📊',
@@ -615,53 +586,28 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             },
             {
               icon: '💊',
-              title: 'Medication Guidance',
-              description: 'Learn about interactions, side effects, and alternatives.',
+              title: 'Medication Questions',
+              description:
+                'General information about a medicine. Check interactions and doses with your pharmacist or doctor.',
             },
             {
               icon: '🩺',
-              title: 'Symptom Analysis',
-              description: 'Describe symptoms and get preliminary insights.',
+              title: 'Symptom Information',
+              description: 'Describe symptoms and get general information, not a diagnosis.',
             },
             {
               icon: '🥗',
               title: 'Wellness Advice',
-              description: 'Personalized nutrition and lifestyle recommendations.',
+              description: 'Nutrition and lifestyle suggestions based on what you tell it.',
             },
             {
               icon: '🔒',
-              title: 'Private & Secure',
-              description: 'Your health data stays encrypted and private.',
+              title: 'Where Your Words Go',
+              description:
+                'Messages are encrypted in transit and sent to an AI model provider to be answered.',
             },
           ],
         } as FeaturesContent,
-      },
-      {
-        id: 'professionals',
-        type: 'benefits',
-        content: {
-          badge: 'For Healthcare Professionals',
-          title: 'Clinical Decision Support',
-          subtitle: 'Tools designed to enhance, not replace, medical expertise.',
-          columns: 3,
-          benefits: [
-            {
-              icon: '📚',
-              title: 'Research Assistant',
-              description: 'Quick access to relevant studies and clinical trials.',
-            },
-            {
-              icon: '📋',
-              title: 'Case Analysis',
-              description: 'AI-assisted review of complex medical cases.',
-            },
-            {
-              icon: '⚕️',
-              title: 'Guidelines Integration',
-              description: 'Current clinical guidelines at your fingertips.',
-            },
-          ],
-        } as BenefitsContent,
       },
       {
         id: 'health-topics',
@@ -681,7 +627,7 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
             {
               icon: '\u{1F9E0}',
               title: 'Mental Wellness',
-              description: 'Stress, mood, and evidence-based coping strategies.',
+              description: 'Stress, mood, and coping strategies.',
             },
             {
               icon: '\u{1F957}',
@@ -707,39 +653,12 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         } as FeaturesContent,
       },
       {
-        id: 'regimens',
-        type: 'how-it-works',
-        content: {
-          title: 'Personalized Health Regimens',
-          steps: [
-            {
-              icon: '\u{1F4CB}',
-              title: 'Imhotep Basic',
-              description:
-                'Low cost, about 30 minutes a day, low complexity — and still fully customised to you.',
-            },
-            {
-              icon: '\u{1F4C8}',
-              title: 'Imhotep Advanced',
-              description:
-                'Medium cost, one to two hours a day, for people who want to go deeper without a full protocol.',
-            },
-            {
-              icon: '\u2696\uFE0F',
-              title: 'Compared to Blueprint',
-              description:
-                'High cost, three or more hours a day, high complexity, and limited customisation.',
-            },
-          ],
-        } as HowItWorksContent,
-      },
-      {
         id: 'vision',
         type: 'vision',
         content: {
           badge: 'Our Vision',
           title: 'Democratizing Health Knowledge',
-          subtitle: 'Making evidence-based health information accessible to everyone.',
+          subtitle: 'Making health information accessible to everyone.',
           phases: [
             {
               phase: 'Phase 1',
@@ -749,7 +668,7 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
               description: 'AI-powered health education and guidance.',
               capabilities: [
                 'Symptom information',
-                'Medication lookup',
+                'Medication questions',
                 'Lab result explanation',
                 'Wellness guidance',
               ],
@@ -775,7 +694,7 @@ export const botPageConfigs: Record<string, BotPageConfig> = {
         type: 'cta',
         content: {
           title: 'Start Your Health Journey',
-          subtitle: 'Get personalized, evidence-based health guidance today.',
+          subtitle: 'Ask a health question today. General information, not a diagnosis.',
           primaryButton: {
             text: 'Chat with Imhotep',
             useTryLink: true,

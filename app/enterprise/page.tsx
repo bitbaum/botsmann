@@ -5,7 +5,7 @@ import { ConsultationFormLoader } from '@/components/ConsultationFormLoader';
 export const metadata: Metadata = {
   title: 'Enterprise | Botsmann',
   description:
-    'Deploy private AI professionals for your organization. On-premises deployment, team accounts, custom training, and enterprise-grade security.',
+    'AI professionals for your organisation: hosted by us, or self-hosted from the open source code. Custom bots answer from your documents.',
 };
 
 /**
@@ -18,15 +18,15 @@ export default function EnterprisePage() {
       icon: '⚖️',
       title: 'Law Firms',
       description:
-        'AI legal research assistants for associates. Contract analysis, case law search, and document review at scale.',
+        'AI legal assistants for associates. Contract analysis, summaries and document review. Lex has no case law database: it answers from the model and your documents.',
       features: ['Contract analysis', 'Legal research', 'Document review', 'Case summarization'],
     },
     {
       icon: '⚕️',
       title: 'Medical Practices',
       description:
-        'AI health assistants for patient education and triage support. Help patients understand their care.',
-      features: ['Patient education', 'Symptom triage', 'Care explanations', 'Wellness guidance'],
+        'AI health assistants for patient education. General health information from an AI model, not a medical device and not a diagnosis.',
+      features: ['Patient education', 'Care explanations', 'Wellness guidance'],
     },
     {
       icon: '💼',
@@ -39,8 +39,8 @@ export default function EnterprisePage() {
       icon: '🏢',
       title: 'Enterprises',
       description:
-        'Custom AI professionals trained on your internal knowledge base. Private, secure, and compliant.',
-      features: ['Custom training', 'Knowledge base', 'Team collaboration', 'Usage analytics'],
+        'Custom AI professionals that answer from your internal documents, hosted by us or on your own server.',
+      features: ['Custom bots', 'Knowledge base', 'Self-hosting'],
     },
   ];
 
@@ -56,24 +56,9 @@ export default function EnterprisePage() {
           />
         </svg>
       ),
-      title: 'On-Premises Deployment',
+      title: 'Self-Hosting',
       description:
-        'Deploy Botsmann entirely on your infrastructure. Your data never leaves your network.',
-    },
-    {
-      icon: (
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth={2}
-            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
-          />
-        </svg>
-      ),
-      title: 'Team Accounts',
-      description:
-        'Manage user access, set permissions, and monitor usage across your organization.',
+        'Botsmann is open source (MIT). Run it on your own server with a local model through Ollama, and no outside model provider reads your messages.',
     },
     {
       icon: (
@@ -86,9 +71,9 @@ export default function EnterprisePage() {
           />
         </svg>
       ),
-      title: 'Custom Training',
+      title: 'Custom Bots',
       description:
-        'Train AI professionals on your internal documents, procedures, and knowledge base.',
+        'Give a bot your documents and instructions. It answers from them by retrieval; the model itself is not retrained.',
     },
     {
       icon: (
@@ -119,29 +104,14 @@ export default function EnterprisePage() {
       title: 'Audit Logs',
       description: 'Planned: a record of who accessed what and when. Not available yet.',
     },
-    {
-      icon: (
-        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            strokeWidth={2}
-            d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-          />
-        </svg>
-      ),
-      title: 'API Access',
-      description:
-        'Integrate AI professionals into your existing workflows and applications via REST API.',
-    },
   ];
 
   // What is true today, not certifications: Botsmann holds none (no SOC 2,
   // ISO 27001 or HIPAA audit, no BAA). Listing them was a claim nobody could back.
   const compliance = [
     { name: 'Encrypted in transit', icon: '✓' },
-    { name: 'Hosted in the EU', icon: '✓' },
-    { name: 'Never used for training', icon: '✓' },
+    { name: 'Runs on our own server', icon: '✓' },
+    { name: 'We do not train on your data', icon: '✓' },
     { name: 'Self-hosting possible', icon: '✓' },
   ];
 
@@ -158,7 +128,7 @@ export default function EnterprisePage() {
         <section className="text-center mb-20 pt-8">
           <div className="inline-flex items-center gap-2 bg-action-tint text-action px-4 py-2 rounded-full text-sm font-medium mb-8">
             <span className="w-2 h-2 bg-action rounded-full" />
-            <span>Enterprise-Grade AI Professionals</span>
+            <span>AI Professionals for Organisations</span>
           </div>
 
           <h1 className="text-4xl md:text-6xl font-bold mb-8 leading-tight">
@@ -168,8 +138,8 @@ export default function EnterprisePage() {
           </h1>
 
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Deploy private AI assistants for your law firm, medical practice, or business. Full data
-            sovereignty, custom training, and enterprise security.
+            AI assistants for your law firm, medical practice, or business: hosted by us, or run
+            from the open source code on your own server with a local model.
           </p>
 
           <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -178,7 +148,7 @@ export default function EnterprisePage() {
               className="group bg-action text-white px-8 py-4 rounded-xl text-lg font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300"
             >
               <span className="flex items-center justify-center gap-2">
-                Schedule a Demo
+                Ask for a Demo
                 <svg
                   className="w-5 h-5 group-hover:translate-x-1 transition-transform"
                   fill="none"
@@ -260,7 +230,7 @@ export default function EnterprisePage() {
               <span className="text-ink">Enterprise Features</span>
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Everything you need to deploy AI professionals at scale
+              What exists today, and what is planned
             </p>
           </div>
 
@@ -286,7 +256,9 @@ export default function EnterprisePage() {
             <div className="text-center mb-10">
               <h2 className="text-3xl font-bold mb-4">Security & Compliance</h2>
               <p className="text-gray-300 max-w-2xl mx-auto">
-                What we do with your data today. Botsmann holds no security certifications yet
+                What we do with your data today. Messages are sent to an AI model provider (Groq or
+                OpenRouter) to be answered, and its terms apply. Botsmann holds no security
+                certifications yet
               </p>
             </div>
 
@@ -315,9 +287,7 @@ export default function EnterprisePage() {
             <h2 className="text-3xl font-bold mb-4">
               <span className="text-ink">Get in Touch</span>
             </h2>
-            <p className="text-gray-600">
-              Schedule a demo or discuss your specific requirements with our team
-            </p>
+            <p className="text-gray-600">Ask for a demo or tell us what you need</p>
           </div>
 
           <div className="bg-white rounded-2xl p-8 shadow-xl border border-gray-100 max-w-xl mx-auto">

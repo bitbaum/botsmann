@@ -12,8 +12,8 @@ export default function About() {
         </h1>
         <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">
           Botsmann brings AI-powered professionals to your fingertips. Get guidance from specialized
-          advisors in law, health, research, language, art, and business - available 24/7,
-          completely private, at a fraction of traditional costs.
+          advisors in law, health, research, language, art, and business - available 24/7 and free
+          to try. They are AI models, not licensed professionals.
         </p>
       </section>
 
@@ -22,10 +22,9 @@ export default function About() {
         <h2 className="text-2xl font-bold mb-6 text-gray-900">The Problem We Solve</h2>
         <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
           <p className="text-lg text-gray-600 mb-6">
-            Expert advice has always been a privilege. Consulting a lawyer costs hundreds per hour.
-            Seeing a specialist takes weeks of waiting. Financial advisors serve only those with
-            significant assets. This creates a world where quality guidance is available only to
-            those who can afford it.
+            Expert advice has long been a privilege. A lawyer, a medical specialist or a financial
+            adviser costs money and takes time to reach, so good guidance goes mostly to those who
+            can afford it.
           </p>
           <p className="text-lg text-gray-600">
             <strong className="text-gray-900">
@@ -41,8 +40,8 @@ export default function About() {
       <section className="max-w-4xl mx-auto px-6 py-12">
         <h2 className="text-2xl font-bold mb-6 text-gray-900">Our AI Professionals</h2>
         <p className="text-lg text-gray-600 mb-8">
-          Each Botsmann professional is specialized in their domain, trained to provide thoughtful,
-          accurate guidance while respecting their limitations.
+          Each Botsmann professional is a general AI model with instructions for its domain. It can
+          be wrong, says what it cannot do and tells you when to see a professional.
         </p>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
           {professionals.map((pro) => (
@@ -66,29 +65,29 @@ export default function About() {
         <h2 className="text-2xl font-bold mb-6 text-gray-900">Privacy First</h2>
         <div className="bg-action-tint rounded-2xl p-8 border border-edge">
           <p className="text-lg text-gray-700 mb-6">
-            Your conversations with our AI professionals are private. We do not use your data to
-            train models. To answer you, your messages are processed by our AI model providers, and
-            by no one else. Your health questions, legal concerns, and business plans remain yours.
+            We do not use your data to train models. To answer you, your messages are sent to an AI
+            model provider (Groq or OpenRouter), and that provider's terms apply to what it does
+            with them. Conversations and documents you save are stored on our server.
           </p>
           <ul className="space-y-3">
             <li className="flex items-center gap-3">
               <span className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600">
                 &#10003;
               </span>
-              <span className="text-gray-700">End-to-end encryption for all conversations</span>
+              <span className="text-gray-700">Encrypted in transit (TLS)</span>
             </li>
             <li className="flex items-center gap-3">
               <span className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600">
                 &#10003;
               </span>
-              <span className="text-gray-700">Your data is never used for model training</span>
+              <span className="text-gray-700">We do not train models on your data</span>
             </li>
             <li className="flex items-center gap-3">
               <span className="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center text-green-600">
                 &#10003;
               </span>
               <span className="text-gray-700">
-                On-premises deployment available for enterprises
+                Open source: you can run it on your own server with a local model
               </span>
             </li>
           </ul>
@@ -122,17 +121,14 @@ export default function About() {
         <h2 className="text-2xl font-bold mb-6 text-gray-900">For Enterprises</h2>
         <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
           <p className="text-lg text-gray-600 mb-6">
-            Law firms, medical practices, research institutions, and businesses can deploy Botsmann
-            professionals for their teams with enterprise-grade security and compliance.
+            Law firms, medical practices, research institutions, and businesses can use Botsmann
+            hosted by us, or run the open source code on their own server. Botsmann holds no
+            security certifications yet.
           </p>
           <ul className="space-y-3 mb-8">
             <li className="flex items-center gap-3">
               <span className="text-action">&#10140;</span>
-              <span className="text-gray-700">On-premises deployment options</span>
-            </li>
-            <li className="flex items-center gap-3">
-              <span className="text-action">&#10140;</span>
-              <span className="text-gray-700">SSO and team management</span>
+              <span className="text-gray-700">Self-hosting from the open source code</span>
             </li>
             <li className="flex items-center gap-3">
               <span className="text-action">&#10140;</span>
@@ -140,7 +136,7 @@ export default function About() {
             </li>
             <li className="flex items-center gap-3">
               <span className="text-action">&#10140;</span>
-              <span className="text-gray-700">Custom training on your knowledge base</span>
+              <span className="text-gray-700">Custom bots that answer from your documents</span>
             </li>
           </ul>
           <Link

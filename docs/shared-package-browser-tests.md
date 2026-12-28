@@ -11,3 +11,5 @@ The `browser-smoke.yml` workflow runs these journeys for changes and dispatches,
 providing the browser evidence required by Fleet's shared package rollout gate.
 It uses no production account, recipient or paid model. These checks do not
 certify actual email delivery, Supabase registration or every bot/chat journey.
+The table-of-contents jump is not exercised: the one published post has two
+headings and the contents list shows from three.

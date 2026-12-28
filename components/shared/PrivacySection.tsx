@@ -2,7 +2,7 @@ import { type FC } from 'react';
 
 /**
  * Privacy & Security section for the homepage
- * Emphasizes Botsmann's privacy-first approach
+ * Says what happens to a visitor's messages and documents
  */
 export const PrivacySection: FC = () => {
   const features = [
@@ -20,7 +20,7 @@ export const PrivacySection: FC = () => {
       iconBg: 'bg-action-tint',
       title: 'Encrypted in transit',
       description:
-        'Your conversations travel encrypted. To answer, they are processed by our AI model providers; they are never used to train models.',
+        'Your conversations travel encrypted. To answer, they are sent to an AI model provider: Groq or OpenRouter.',
     },
     {
       icon: (
@@ -36,7 +36,7 @@ export const PrivacySection: FC = () => {
       iconBg: 'bg-action-tint',
       title: 'No Data Training',
       description:
-        'Your information is never used to train AI models. Your intellectual property stays yours.',
+        'We do not train AI models on your conversations or documents. What a model provider does with a message is set by its own terms.',
     },
     {
       icon: (
@@ -51,7 +51,8 @@ export const PrivacySection: FC = () => {
       ),
       iconBg: 'bg-action-tint',
       title: 'You Control Your Data',
-      description: 'Delete your data anytime. Export everything. No lock-in, no hidden retention.',
+      description:
+        'Delete a document, a conversation or your whole account yourself, at any time. There is no data export.',
     },
   ];
 
@@ -60,11 +61,10 @@ export const PrivacySection: FC = () => {
       <div className="bg-surface border border-edge rounded-card p-8 md:p-12">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl font-semibold mb-4 text-ink">
-            Your Data Stays Yours
+            What Happens to Your Data
           </h2>
           <p className="text-ink-muted max-w-2xl mx-auto text-lg">
-            Unlike other AI tools, we built privacy into our foundation. Your conversations are
-            confidential, your documents are secure, and you remain in control.
+            What leaves our server, what we keep and what you can delete, said plainly.
           </p>
         </div>
 

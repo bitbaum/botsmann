@@ -16,7 +16,7 @@ Six built-in specialists. Each with scoped knowledge, calibrated personality, an
 | Professional | Domain   | Specialty                                             |
 | ------------ | -------- | ----------------------------------------------------- |
 | **Lex**      | Legal    | Contract review, case analysis, regulatory compliance |
-| **Imhotep**  | Health   | Evidence-based insights, research assistance          |
+| **Imhotep**  | Health   | General health information, lab results explained     |
 | **Nerd**     | Research | Systematization, web scraping, discovery              |
 | **Heidi**    | Language | German/Swiss German, translation, culture             |
 | **Muse**     | Art      | Style analysis, composition, art history              |

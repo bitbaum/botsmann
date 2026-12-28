@@ -25,7 +25,7 @@ export default function HomePage() {
           <p className="text-xl md:text-2xl text-ink-muted mb-12 max-w-2xl mx-auto leading-relaxed font-sans">
             Considered counsel from AI specialists in law, health, research and more.
             <span className="block mt-2 text-lg">
-              Available around the clock. Wholly private. At a fraction of the cost.
+              Available around the clock. Open source. Answered by AI models, not by people.
             </span>
           </p>
 
@@ -73,12 +73,14 @@ export default function HomePage() {
           {/* Key Benefits */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-px bg-edge rounded-card overflow-hidden border border-edge max-w-4xl mx-auto">
             <div className="bg-surface p-6 text-left">
-              <div className="font-serif font-semibold text-ink mb-1">Complete privacy</div>
-              <div className="text-sm text-ink-muted">Your data never leaves your control.</div>
+              <div className="font-serif font-semibold text-ink mb-1">Plain about your data</div>
+              <div className="text-sm text-ink-muted">
+                Messages go to an AI model provider to be answered.
+              </div>
             </div>
             <div className="bg-surface p-6 text-left">
               <div className="font-serif font-semibold text-ink mb-1">Always available</div>
-              <div className="text-sm text-ink-muted">Expert guidance whenever you need it.</div>
+              <div className="text-sm text-ink-muted">AI guidance whenever you need it.</div>
             </div>
             <div className="bg-surface p-6 text-left">
               <div className="font-serif font-semibold text-ink mb-1">Personalised</div>
@@ -94,8 +96,8 @@ export default function HomePage() {
               Meet Your AI Professionals
             </h2>
             <p className="text-lg text-ink-muted max-w-2xl mx-auto">
-              Choose the expert advisor that matches your needs. Each professional brings
-              specialized knowledge and a unique approach.
+              Choose the AI advisor that matches your needs. Each one is an AI model with
+              instructions for its field, not a licensed professional.
             </p>
           </div>
 

@@ -95,10 +95,11 @@ export default function MyDataPage() {
             </svg>
           </div>
           <div>
-            <p className="font-medium text-green-800">Your data is private</p>
+            <p className="font-medium text-green-800">Where your documents go</p>
             <p className="text-sm text-green-700">
-              Documents are encrypted and only accessible to you. We never use your data to train AI
-              models.
+              Documents are stored on our server and shown only to your account. When you ask a
+              question, the passages that match are sent to an AI model provider to be answered. We
+              do not train AI models on them.
             </p>
           </div>
         </div>

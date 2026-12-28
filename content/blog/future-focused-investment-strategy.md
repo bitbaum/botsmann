@@ -3,7 +3,7 @@ title: 'The Future-Focused Investment Strategy: Balancing Vision and Volatility'
 date: '2025-03-12'
 author: 'Botsmann Team'
 excerpt: 'A blueprint for investing in the technologies shaping tomorrow—balancing long-term growth with short-term market opportunities.'
-published: true
+published: false
 tags: ['investment', 'technology', 'singularity', 'commodities', 'startups']
 featuredImage: '/blog/future-focused-investment-strategy/featured.jpg'
 ---

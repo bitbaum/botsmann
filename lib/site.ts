@@ -9,7 +9,7 @@ export const site = {
   // ONE headline value prop — must match the hero H1 and footer.
   tagline: 'Your Private AI Professionals',
   description:
-    'Private AI that works with your data. Upload documents, ask questions, get answers with citations. Pre-built assistants for legal, medical, research, and more.',
+    'AI assistants that work with your documents. Upload documents, ask questions, get answers with citations. Pre-built assistants for legal, medical, research, and more.',
   // Where the site ACTUALLY serves. botsmann.com has no DNS A record, so
   // everything derived from this — canonical URL, og:image, sitemap entries —
   // pointed at a host that does not resolve. Point it back only once that
@@ -17,7 +17,8 @@ export const site = {
   url: 'https://botsmann.orangecat.ch',
   author: 'Botsmann AI',
   social: {
-    github: 'https://github.com/g-but',
+    // The product's own repository: the footer links the licence file in it.
+    github: 'https://github.com/bitbaum/botsmann',
     twitter: 'https://twitter.com/AithelionV',
   },
 } as const;
