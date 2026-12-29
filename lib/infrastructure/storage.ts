@@ -6,7 +6,7 @@ export const storageOptions: StorageOption[] = [
   {
     id: 'cloud',
     name: 'Cloud',
-    description: 'Secure cloud storage with end-to-end encryption',
+    description: 'Stored on our server. Encrypted in transit, not end-to-end.',
     status: 'available',
     icon: '☁️',
   },

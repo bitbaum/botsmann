@@ -3,6 +3,15 @@
 What changed for people who use Botsmann, newest first. Taken from the
 repository's history; each line names its pull request.
 
+## 2026-12-29
+
+- The document test says your document is sent to our server and to Groq, and
+  is not stored; it no longer says files stay in the browser.
+- The documents page and the storage card no longer promise local processing
+  or end-to-end encryption.
+- The privacy texts link the data rules of Groq and OpenRouter.
+- No built-in contact address uses botsmann.com, which is not registered.
+
 ## 2026-12-28
 
 - The pages say only what the code does. Said: "Wholly private", "Your data

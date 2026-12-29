@@ -42,8 +42,8 @@ export default function TryPage() {
             <span className="text-action">Chat With Your Documents</span>
           </h1>
           <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-            Upload any text document and ask questions about it. No account required. Your documents
-            stay in your browser - nothing is stored on our servers.
+            Upload any text document and ask questions about it. No account required. Your document
+            is sent to our server and to the AI provider Groq to answer you. We do not store it.
           </p>
         </div>
 
@@ -87,9 +87,9 @@ export default function TryPage() {
             </ol>
             <div className="mt-4 pt-4 border-t border-edge">
               <p className="text-sm text-gray-600">
-                <strong>Privacy:</strong> Your documents are processed in your browser and sent
-                directly to the AI. Nothing is stored on our servers. For persistent storage and
-                advanced features,{' '}
+                <strong>Privacy:</strong> Your document is sent to our server and to the AI provider
+                Groq to answer you. We do not store it. For persistent storage and advanced
+                features,{' '}
                 <Link href="/auth/signup" className="text-action hover:underline">
                   create a free account
                 </Link>

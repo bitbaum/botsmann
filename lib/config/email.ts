@@ -6,6 +6,8 @@
  * Validation happens at runtime when email service is used.
  */
 
+import { site } from '@/lib/site';
+
 /**
  * Get environment variable with fallback default
  * Defaults are used for development and build, but should be overridden
@@ -18,15 +20,15 @@ const getEnvWithDefault = (key: string, fallback: string): string => {
 /**
  * Email Addresses
  *
+ * No fallback address: botsmann.com is not registered, so mail to it bounces
+ * and whoever registers it would read what visitors wrote.
+ *
  * The SENDER is not configured here: @bitbaum/mail-kit reads RESEND_FROM
  * (fleet env SSOT) with the conventional fleet sender as fallback.
  */
 export const EMAIL_ADDRESSES = {
   /** Email address for admin notifications */
-  admin: getEnvWithDefault('ADMIN_EMAIL', 'admin@botsmann.com'),
-
-  /** Email address for customer support */
-  support: getEnvWithDefault('SUPPORT_EMAIL', 'support@botsmann.com'),
+  admin: getEnvWithDefault('ADMIN_EMAIL', ''),
 } as const;
 
 /**
@@ -45,10 +47,10 @@ export const EMAIL_SUBJECTS = {
 export const EMAIL_URLS = {
   dashboard: process.env.NEXT_PUBLIC_APP_URL
     ? `${process.env.NEXT_PUBLIC_APP_URL}/dashboard`
-    : 'https://botsmann.com/dashboard',
+    : `${site.url}/dashboard`,
   unsubscribe: process.env.NEXT_PUBLIC_APP_URL
     ? `${process.env.NEXT_PUBLIC_APP_URL}/unsubscribe`
-    : 'https://botsmann.com/unsubscribe',
+    : `${site.url}/unsubscribe`,
 } as const;
 
 export type EmailConfig = {

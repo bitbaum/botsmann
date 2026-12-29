@@ -20,7 +20,7 @@ export const PrivacySection: FC = () => {
       iconBg: 'bg-action-tint',
       title: 'Encrypted in transit',
       description:
-        'Your conversations travel encrypted. To answer, they are sent to an AI model provider: Groq or OpenRouter.',
+        'Your conversations travel encrypted. To answer you, your messages go to our AI providers, Groq and OpenRouter. Do not enter anything you would not send to them.',
     },
     {
       icon: (
@@ -35,8 +35,19 @@ export const PrivacySection: FC = () => {
       ),
       iconBg: 'bg-action-tint',
       title: 'No Data Training',
-      description:
-        'We do not train AI models on your conversations or documents. What a model provider does with a message is set by its own terms.',
+      description: (
+        <>
+          Botsmann does not train models on your data. Our AI providers have their own rules:{' '}
+          <a href="https://console.groq.com/docs/your-data" className="underline">
+            Groq
+          </a>{' '}
+          and{' '}
+          <a href="https://openrouter.ai/privacy" className="underline">
+            OpenRouter
+          </a>
+          .
+        </>
+      ),
     },
     {
       icon: (

@@ -155,8 +155,9 @@ export default function DocumentsPage() {
             </li>
           </ol>
           <p className="mt-4 text-sm text-action">
-            Your documents are private and only accessible to you. Processing happens locally using
-            free AI models. Your conversations are saved automatically.
+            Only your account can open your documents. We store them on our server, and parts of
+            them go to the AI provider when you ask a question. Your conversations are saved
+            automatically.
           </p>
         </div>
       </div>
