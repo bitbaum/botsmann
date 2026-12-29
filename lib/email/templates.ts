@@ -1,4 +1,4 @@
-import { EMAIL_ADDRESSES, EMAIL_URLS } from '@/lib/config/email';
+import { EMAIL_URLS } from '@/lib/config/email';
 
 /**
  * Generate welcome email HTML template
@@ -40,7 +40,7 @@ export const getWelcomeEmailTemplate = (data: {
     <a href="${EMAIL_URLS.dashboard}" class="button">Visit Your Dashboard</a>
     <div class="footer">
       <p>Best regards,<br>The Botsmann Team</p>
-      <p>Questions? Reply to this email or contact us at ${EMAIL_ADDRESSES.support}</p>
+      <p>Questions? Reply to this email.</p>
     </div>
   </div>
 </body>
@@ -81,7 +81,7 @@ export const welcomeEmailTemplate = `
     <a href="{{dashboardUrl}}" class="button">Visit Your Dashboard</a>
     <div class="footer">
       <p>Best regards,<br>The Botsmann Team</p>
-      <p>Questions? Reply to this email or contact us at {{supportEmail}}</p>
+      <p>Questions? Reply to this email.</p>
     </div>
   </div>
 </body>

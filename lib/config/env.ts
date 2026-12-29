@@ -34,7 +34,7 @@ const serverSchema = z.object({
 
   // Email — transport env (RESEND_API_KEY / RESEND_FROM) is read by
   // @bitbaum/mail-kit directly; only recipient addresses live here.
-  ADMIN_EMAIL: z.string().email().default('admin@botsmann.com'),
+  ADMIN_EMAIL: z.string().email().optional(),
 
   // API key for middleware
   API_KEY: z.string().default('development-key'),

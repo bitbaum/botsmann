@@ -65,9 +65,17 @@ export default function About() {
         <h2 className="text-2xl font-bold mb-6 text-gray-900">Privacy First</h2>
         <div className="bg-action-tint rounded-2xl p-8 border border-edge">
           <p className="text-lg text-gray-700 mb-6">
-            We do not use your data to train models. To answer you, your messages are sent to an AI
-            model provider (Groq or OpenRouter), and that provider's terms apply to what it does
-            with them. Conversations and documents you save are stored on our server.
+            Botsmann does not train models on your data. To answer you, your messages are sent to an
+            AI model provider (Groq or OpenRouter). Conversations and documents you save are stored
+            on our server. Our AI providers have their own rules:{' '}
+            <a href="https://console.groq.com/docs/your-data" className="underline">
+              Groq
+            </a>{' '}
+            and{' '}
+            <a href="https://openrouter.ai/privacy" className="underline">
+              OpenRouter
+            </a>
+            .
           </p>
           <ul className="space-y-3">
             <li className="flex items-center gap-3">
